@@ -4,11 +4,21 @@ import { getCollection } from "astro:content";
 import { formatContentDate, getContentDateKey, getEasternDateKey } from "../../utils/dates";
 
 const today = getEasternDateKey(new Date());
+const getListingDate = (data: { pubDate: Date; updatedDate?: Date }) => {
+  const { pubDate, updatedDate } = data;
+  return updatedDate && updatedDate > pubDate && getContentDateKey(updatedDate) <= today
+    ? updatedDate
+    : pubDate;
+};
 const posts = (await getCollection("blog"))
   .filter(
     (post) => !post.data.draft && getContentDateKey(post.data.pubDate) <= today,
   )
-  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+  .sort((a, b) =>
+    getListingDate(b.data).valueOf() - getListingDate(a.data).valueOf() ||
+    b.data.pubDate.valueOf() - a.data.pubDate.valueOf() ||
+    a.id.localeCompare(b.id),
+  );
 
 const title = "One More Moment Blog | Adult Cancer Wishes and Family Stories";
 const description =
@@ -43,8 +53,9 @@ const description =
                 )}
                 <div class="flex flex-1 flex-col p-6">
                   <div class="mb-3 text-xs font-semibold tracking-wider uppercase opacity-60">
-                    <time datetime={getContentDateKey(post.data.pubDate)}>
-                      {formatContentDate(post.data.pubDate)}
+                    <time datetime={getContentDateKey(getListingDate(post.data))}>
+                      {getListingDate(post.data) > post.data.pubDate ? "Updated " : ""}
+                      {formatContentDate(getListingDate(post.data))}
                     </time>
                   </div>
                   <h2 class="group-hover:text-primary mb-3 text-2xl leading-tight font-bold transition-colors">
