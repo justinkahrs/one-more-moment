@@ -1,8 +1,11 @@
 ---
 title: "What to Do When an Adult Cancer Wish Needs to Happen Quickly"
-description: "Learn what families can do when an adult cancer wish is urgent, what information to share, and how One More Moment responds when time may be limited."
+seoTitle: "How Soon Can an Adult Cancer Wish Happen? | One More Moment"
+description: "How long does an adult cancer wish take? Learn what affects timing, how to request urgent wish support, and how One More Moment helps Michigan families."
 pubDate: "2026-09-22"
-author: "Jason Pohlonski, Founder & Executive Director"
+updatedDate: "2026-12-01"
+author: "Jason Pohlonski"
+authorRole: "Founder and Executive Director of One More Moment"
 tags:
   [
     "One More Moment",
@@ -18,21 +21,36 @@ imageAlt: "A loved one and caregiver quietly coordinating plans by phone in a wa
 draft: false
 ---
 
-If time may be limited, reach out as soon as possible. Families do not need to have every detail figured out before starting the conversation.
+**There is no fixed timeline for granting an adult cancer wish.** A local meal or family gathering may take less coordination than an overnight trip, but even a straightforward request depends on the person's circumstances, availability and resources.
 
-When an adult cancer wish needs to happen quickly, the most helpful first step is to share the basic situation, the timing concern, and what might feel meaningful to the person facing cancer. One More Moment can then begin reviewing what may be possible.
+If you are worried about time, tell us when you first reach out. You do not need a completed itinerary or a confirmed date before contacting One More Moment.
 
-Families may search for phrases like "urgent adult cancer wish," "last wish for adult with cancer," "cancer wish near end of life," "hospice wish for adults," or "how fast can an adult cancer wish happen" when they are trying to help someone they love. One More Moment is an independent Michigan nonprofit and is not affiliated with Make-A-Wish. We help adults in Michigan facing Stage IV, advanced, or metastatic cancer create meaningful Moments with loved ones.
-
-No organization can promise that every request will be fulfilled or completed within a specific timeline. Health, availability, cost, donor support, and logistics can all affect what is possible. Starting early and staying flexible gives the team the best chance to explore a meaningful option.
+We are an independent Michigan nonprofit helping adults facing Stage IV, advanced, or metastatic cancer create meaningful Moments with loved ones. We are not affiliated with Make-A-Wish. Each request is reviewed individually, and neither approval nor a particular completion date can be guaranteed.
 
 For a broader overview, visit our guide to [adult cancer wishes in Michigan](/adult-cancer-wishes-michigan/).
+
+## How Soon Can an Adult Cancer Wish Be Granted?
+
+The amount of planning involved often depends on the experience itself. Here are a few examples of what may need to happen before a Moment can be arranged.
+
+| Requested experience | What may need to be coordinated |
+| --- | --- |
+| A favorite meal at home | Meal arrangements, dietary preferences and a convenient time |
+| Dinner with family at a restaurant | Reservations, accessibility, transportation and family schedules |
+| A local sporting event | Ticket availability, accessible seating and transportation |
+| An overnight getaway | Lodging, travel arrangements, accessibility, funding and family availability |
+
+These are examples, not promised turnaround times. A local experience can still be difficult to arrange on short notice, and a more involved request may sometimes come together when the right resources are available.
+
+When you contact us, let us know if there is a particular date that matters, such as an anniversary or a visit from family. If you have a deadline because someone's circumstances are changing, share that concern privately so we can take it into account.
+
+There is no fee to request or receive an approved One More Moment experience. Families do not need to pay to have a request reviewed more quickly. Learn more about [whether adult cancer wishes are free](/blog/are-adult-cancer-wishes-free-for-families-facing-stage-4-cancer/).
 
 ## Why Timing Can Matter
 
 Health and daily circumstances can change quickly for someone facing advanced cancer. Energy may be different from one day to the next. Mobility, treatment schedules, hospice care, travel ability, weather, and the availability of loved ones or local partners may all shape what can happen.
 
-Earlier contact can create more room to understand the person's wishes, coordinate family schedules, check accessibility, contact vendors, and adapt the plan if something changes. An urgent request can still be reviewed, but less time may mean fewer practical options.
+You do not necessarily need to wait until treatment ends or hospice begins before asking about a Moment. Earlier contact can create more room to understand the person's wishes, coordinate family schedules, check accessibility, contact vendors, and adapt the plan if something changes. An urgent request can still be reviewed, but less time may mean fewer practical options.
 
 If the person is receiving hospice support, read [Can Adults in Hospice Receive a Cancer Wish?](/blog/can-adults-in-hospice-receive-a-cancer-wish/). Families may also find guidance in [Can Adults With Cancer Receive a Wish Near the End of Life?](/blog/can-adults-with-cancer-receive-a-wish-near-the-end-of-life/).
 
@@ -59,7 +77,7 @@ For a more detailed guide, read [What Information Is Needed to Request an Adult 
 
 Families often feel pressure to have the entire plan figured out before asking for help. That pressure can make an already difficult time feel heavier.
 
-Starting the conversation is more important than presenting a polished request. One More Moment may ask follow-up questions about the person's preferences, timing, location, comfort, and the loved ones they hope to include. Those questions help shape an idea that is both meaningful and realistic.
+Starting the conversation is more important than presenting a polished request. If you have already submitted a request and the timing changes, contact us with the updated information rather than assuming the original plan still works. One More Moment may ask follow-up questions about the person's preferences, timing, location, comfort, and the loved ones they hope to include. Those questions help shape an idea that is both meaningful and realistic.
 
 Submitting a request begins a review. It does not guarantee approval, funding, availability, a specific outcome, or a specific timeline.
 
