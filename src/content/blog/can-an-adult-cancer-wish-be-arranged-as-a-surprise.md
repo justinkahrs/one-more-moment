@@ -3,6 +3,8 @@ title: "Can an Adult Cancer Wish Be Arranged as a Surprise?"
 seoTitle: "Can an Adult Cancer Wish Be a Surprise? | One More Moment"
 description: "Can you surprise an adult facing cancer with a special wish? Learn how families can plan a thoughtful Moment while respecting comfort, consent and privacy."
 pubDate: "2026-12-01"
+image: "/blog/can-an-adult-cancer-wish-be-arranged-as-a-surprise.webp.png"
+imageAlt: "Two women surprise an older man with a bouquet in a sunlit garden pavilion."
 draft: false
 author: "Jason Pohlonski"
 authorRole: "Founder and Executive Director of One More Moment"
