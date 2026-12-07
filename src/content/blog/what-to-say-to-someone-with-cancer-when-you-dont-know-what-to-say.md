@@ -4,6 +4,8 @@ description: "Not sure what to say to someone with cancer? Find thoughtful examp
 pubDate: "2026-12-07"
 author: "Jason Pohlonski"
 authorRole: "Founder and Executive Director of One More Moment"
+image: "/blog/Supportive%20Conversation%20by%20the%20Fireplace-1.png"
+imageAlt: "Two friends sharing a supportive conversation beside a fireplace."
 draft: false
 tags: ["One More Moment","Cancer Support","Friendship","Michigan Nonprofit"]
 ---
