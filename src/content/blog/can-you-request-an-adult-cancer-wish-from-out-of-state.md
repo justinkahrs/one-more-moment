@@ -4,6 +4,8 @@ description: "Live outside Michigan but have a loved one facing advanced cancer 
 pubDate: "2026-12-07"
 author: "Jason Pohlonski"
 authorRole: "Founder and Executive Director of One More Moment"
+image: "/blog/Warm%20Virtual%20Connection%20Across%20Michigan-2.png"
+imageAlt: "A woman connecting with a loved one through a video call, with Michigan highlighted on a map."
 draft: false
 tags: ["One More Moment","Adult Cancer Wishes","Long-Distance Caregiving","Michigan Nonprofit"]
 ---
