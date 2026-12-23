@@ -3,6 +3,7 @@ title: "Are Adult Cancer Wishes Free for Families Facing Stage 4 Cancer?"
 seoTitle: "Are Adult Cancer Wishes Free? | One More Moment"
 description: "Are wishes for adults with Stage 4 cancer free? Learn how nonprofit adult cancer wish programs work and how One More Moment helps Michigan families create meaningful experiences without charging recipients."
 pubDate: "2026-11-16"
+updatedDate: "2026-12-23"
 draft: false
 author: "Jason Pohlonski"
 authorRole: "Founder and Executive Director of One More Moment"
@@ -18,6 +19,30 @@ imageAlt: "An adult facing cancer spending meaningful time with loved ones, repr
 ---
 
 **One More Moment does not charge adults facing Stage IV, advanced, or metastatic cancer or their families to request or receive an approved Moment.** Donations and support from businesses, volunteers, and community partners help cover the cost of the experience One More Moment approves.
+
+<aside aria-label="Moment referral guide" style="margin:1.5rem 0;padding:1.25rem 1.5rem;border:1px solid #d2e4df;border-left:5px solid #437d6d;border-radius:12px;background:#eff8f4;color:#18382f;">
+<h2>Who can start a request, and what should you include?</h2>
+<p>If your main question is really <strong>“Do we have to pay, and how do we get started?”</strong> the short answer is this: One More Moment supports adults living in Michigan who are facing Stage IV, advanced, or metastatic cancer, and <strong>family, caregivers, friends, and healthcare professionals can help start a request</strong>. Requests are reviewed individually, and <strong>timing, approval, funding, and availability are not guaranteed</strong>.</p>
+<p>That means families do not need to wait for every detail to be perfect before reaching out. What matters most is sharing a clear picture of the person’s priorities and the practical details you already know.</p>
+<h3>Start with what matters most to the person</h3>
+<p>A wish request is usually easier to understand when it begins with the person’s choice, not a long list of logistics.</p>
+<p>For example: “She wants a quiet family gathering at home more than a big trip.”</p>
+<p>Example: “He would most value time with his children, and the family is flexible about how that could happen.”</p>
+<p>That kind of description helps keep the person’s preferences at the center. If your family has more than one idea, list the first choice and then a second choice rather than trying to force one perfect answer.</p>
+<h3>Share the details you already know</h3>
+<p>You do not need to turn the request into a full event plan. A simple, practical summary is often enough to begin.</p>
+<p>Helpful details may include:</p>
+<ul><li>that the adult lives in Michigan</li><li>that they are facing Stage IV, advanced, or metastatic cancer</li><li>who is helping with the request</li><li>the kind of moment they would value most</li><li>any timing concerns you want the team to be aware of</li><li>the best contact information for follow-up</li></ul>
+<p>If some details are missing, it is still better to be honest than to guess. It is okay to say you are unsure.</p>
+<h3>A simple referral checklist</h3>
+<p>Before you submit the referral form, try this short checklist:</p>
+<ul><li>Confirm the person lives in Michigan</li><li>Describe the moment in one or two plain sentences</li><li>Name a first choice and, if helpful, a second choice</li><li>Add any timing concerns without assuming an outcome</li><li>Include the best person to contact next</li></ul>
+<p>This keeps the request clear without making promises that no one can verify.</p>
+<h3>Reassure families without overpromising</h3>
+<p>Many families asking about cost are also asking something deeper: “Is it okay to hope for this?” A compassionate answer is yes, it is okay to ask. But it is also important to be direct that <strong>requests are reviewed individually</strong> and that <strong>timing, approval, funding, and availability are not guaranteed</strong>.</p>
+<p>That balance helps families feel supported without creating false certainty.</p>
+<p><a href="/refer-a-moment/">Start a free Moment request</a></p>
+</aside>
 
 Policies vary by organization. If you're considering another wish program, ask whether it charges any fees and which expenses it covers before making plans.
 
